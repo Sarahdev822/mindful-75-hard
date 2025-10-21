@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mindful 75 — Balanced Mind Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="top-left">
+        <div id="dayLabel" class="day-label">Day 1 of 75</div>
+        <div id="dateLabel" class="date-label"></div>
+      </div>
+      <div class="top-right">
+        <div id="streak" class="streak">Streak: 0 🔥</div>
+        <button id="resetBtn" class="btn small danger">Reset</button>
+      </div>
+    </header>
+
+    <section class="quote-card">
+      <div id="quoteText" class="quote">Loading wise words…</div>
+    </section>
+
+    <section class="main-card">
+      <h3>Daily Tasks</h3>
+      <ul id="tasks" class="tasks"></ul>
+
+      <div class="task-controls">
+        <button id="addTask" class="btn small">+ Add task</button>
+        <button id="finishDay" class="btn small mint">Mark all done</button>
+      </div>
+
+      <div class="reflection">
+        <label for="reflectionInput" class="ref-title">Daily reflection</label>
+        <textarea id="reflectionInput" placeholder="Write 1–4 lines..."></textarea>
+      </div>
+
+      <div class="progress-row">
+        <div class="progress-info">
+          <div id="progressLabel">Progress: 0%</div>
+          <div id="completedCount" class="muted">0 / 0</div>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <button id="prevBtn" class="btn">◀ Previous</button>
+        <button id="nextBtn" class="btn">Next ▶</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="legend">
+        <span class="recal">Recalibration days glow ✨</span>
+        <span class="tip">• Built for growth. Data saved to your browser.</span>
+      </div>
+    </footer>
+
+    <!-- canvas for celebration -->
+    <canvas id="confettiCanvas" class="confetti"></canvas>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
